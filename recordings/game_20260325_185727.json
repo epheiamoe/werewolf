@@ -1,0 +1,206 @@
+{
+  "game_id": "20260325_185727",
+  "created_at": "2026-03-25T18:57:27.269767",
+  "events": [
+    {
+      "timestamp": "2026-03-25T18:57:29.637592",
+      "event": {
+        "type": "game_start",
+        "players": [
+          {
+            "id": 1,
+            "name": "Player1",
+            "role": "seer"
+          },
+          {
+            "id": 2,
+            "name": "Player2",
+            "role": "villager"
+          },
+          {
+            "id": 3,
+            "name": "Player3",
+            "role": "werewolf"
+          },
+          {
+            "id": 4,
+            "name": "Player4",
+            "role": "guard"
+          },
+          {
+            "id": 5,
+            "name": "Player5",
+            "role": "witch"
+          },
+          {
+            "id": 6,
+            "name": "Player6",
+            "role": "werewolf"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T18:57:29.637612",
+      "event": {
+        "type": "phase_change",
+        "phase": "night_start",
+        "day": 1
+      }
+    },
+    {
+      "timestamp": "2026-03-25T18:57:29.952996",
+      "event": {
+        "type": "night_phase",
+        "phase": "guard",
+        "player": 4
+      }
+    },
+    {
+      "timestamp": "2026-03-25T18:57:34.121313",
+      "event": {
+        "type": "night_phase",
+        "phase": "werewolf",
+        "players": [
+          3,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T18:57:43.000907",
+      "event": {
+        "type": "night_phase",
+        "phase": "seer",
+        "player": 1
+      }
+    },
+    {
+      "timestamp": "2026-03-25T18:57:46.498583",
+      "event": {
+        "type": "night_phase",
+        "phase": "witch",
+        "player": 5
+      }
+    },
+    {
+      "timestamp": "2026-03-25T18:57:50.372499",
+      "event": {
+        "type": "night_deaths",
+        "players": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T18:57:50.373782",
+      "event": {
+        "type": "speech_round_start",
+        "round": 1,
+        "players": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T18:58:16.579805",
+      "event": {
+        "type": "speech_summary",
+        "summary": {
+          "round": 1,
+          "speeches": [
+            {
+              "player": 2,
+              "content": "大家好，我是2号玩家，平民身份。第一轮发言，我还没有太多信息可以分享。作为平民，我会认真听每个人的发言，观察大家的逻辑和状态。希望好人阵营能够团结一致，通过发言和投票找出狼人。我会积极分析每个人的发言内容，也希望大家都能真诚发言，不要划水。过。"
+            },
+            {
+              "player": 3,
+              "content": "我是玩家3，这是第一轮发言，目前还没有太多信息。昨晚发生了什么事情我们还不清楚，需要等待天亮后的信息。我觉得我们应该谨慎发言，不要过早暴露自己的身份。我建议大家可以先简单介绍一下自己的看法，但不要给出太明确的立场。"
+            },
+            {
+              "player": 4,
+              "content": "大家好，我是玩家4，守卫。这是第一轮发言，目前还没有太多信息。作为守卫，我的职责是每晚保护一名玩家。我建议大家可以先简单介绍一下自己的身份和初步想法，但也要注意不要暴露太多信息给狼人。我会仔细观察大家的发言，寻找可疑之处。对于第一轮，我暂时没有特别怀疑的对象，让我们继续观察。"
+            },
+            {
+              "player": 5,
+              "content": "大家好，我是女巫。第一轮发言我暂时不会透露太多信息，但我会告诉大家我有一瓶解药和一瓶毒药。我会谨慎使用我的能力，观察场上的局势发展。建议预言家可以适当隐藏身份，避免过早暴露。过。"
+            },
+            {
+              "player": 6,
+              "content": "我是玩家6，平民身份。昨晚平安夜，说明女巫可能用了救药，或者守卫守对了人。现在信息还很少，建议大家多发言提供信息。我暂时没有特别的怀疑对象，会仔细听大家的发言。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2026-03-25T18:58:16.582405",
+      "event": {
+        "type": "vote_start",
+        "players": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T18:59:15.365861",
+      "event": {
+        "type": "vote_result",
+        "votes": {
+          "2": 0,
+          "3": 1,
+          "4": 1,
+          "5": 0,
+          "6": 0
+        },
+        "max_votes": 1
+      }
+    },
+    {
+      "timestamp": "2026-03-25T18:59:15.992949",
+      "event": {
+        "type": "night_phase",
+        "phase": "guard",
+        "player": 4
+      }
+    },
+    {
+      "timestamp": "2026-03-25T18:59:16.831222",
+      "event": {
+        "type": "night_phase",
+        "phase": "werewolf",
+        "players": [
+          3,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T18:59:24.296100",
+      "event": {
+        "type": "night_phase",
+        "phase": "witch",
+        "player": 5
+      }
+    },
+    {
+      "timestamp": "2026-03-25T18:59:25.448284",
+      "event": {
+        "type": "night_deaths",
+        "players": [
+          2
+        ]
+      }
+    }
+  ],
+  "player_messages": {}
+}

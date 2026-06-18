@@ -1,0 +1,92 @@
+{
+  "game_id": "20260325_190044",
+  "created_at": "2026-03-25T19:00:44.742555",
+  "events": [
+    {
+      "timestamp": "2026-03-25T19:00:46.703844",
+      "event": {
+        "type": "game_start",
+        "players": [
+          {
+            "id": 1,
+            "name": "Player1",
+            "role": "guard"
+          },
+          {
+            "id": 2,
+            "name": "Player2",
+            "role": "seer"
+          },
+          {
+            "id": 3,
+            "name": "Player3",
+            "role": "werewolf"
+          },
+          {
+            "id": 4,
+            "name": "Player4",
+            "role": "witch"
+          },
+          {
+            "id": 5,
+            "name": "Player5",
+            "role": "werewolf"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:00:46.703869",
+      "event": {
+        "type": "phase_change",
+        "phase": "night_start",
+        "day": 1
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:00:47.010919",
+      "event": {
+        "type": "night_phase",
+        "phase": "guard",
+        "player": 1
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:00:53.474257",
+      "event": {
+        "type": "night_phase",
+        "phase": "werewolf",
+        "players": [
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:01:07.448200",
+      "event": {
+        "type": "night_phase",
+        "phase": "seer",
+        "player": 2
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:01:11.564027",
+      "event": {
+        "type": "night_phase",
+        "phase": "witch",
+        "player": 4
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:01:16.782166",
+      "event": {
+        "type": "night_deaths",
+        "players": [
+          1
+        ]
+      }
+    }
+  ],
+  "player_messages": {}
+}

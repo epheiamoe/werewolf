@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: werewolf
+Version: 0.1.0
+Summary: AWerewolf multiplayer TUI game with LLM agents
+Requires-Python: >=3.10
+Requires-Dist: textual>=0.50.0
+Requires-Dist: openai>=1.0.0
+Requires-Dist: httpx>=0.25.0
+Requires-Dist: pytest>=7.4.0
+Requires-Dist: pytest-asyncio>=0.21.0
+Requires-Dist: pyyaml>=6.0

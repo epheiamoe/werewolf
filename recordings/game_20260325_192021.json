@@ -1,0 +1,519 @@
+{
+  "game_id": "20260325_192021",
+  "created_at": "2026-03-25T19:20:21.015106",
+  "events": [
+    {
+      "timestamp": "2026-03-25T19:20:23.362370",
+      "event": {
+        "type": "game_start",
+        "players": [
+          {
+            "id": 1,
+            "name": "Player1",
+            "role": "guard"
+          },
+          {
+            "id": 2,
+            "name": "Player2",
+            "role": "werewolf"
+          },
+          {
+            "id": 3,
+            "name": "Player3",
+            "role": "seer"
+          },
+          {
+            "id": 4,
+            "name": "Player4",
+            "role": "villager"
+          },
+          {
+            "id": 5,
+            "name": "Player5",
+            "role": "witch"
+          },
+          {
+            "id": 6,
+            "name": "Player6",
+            "role": "werewolf"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:20:23.362392",
+      "event": {
+        "type": "phase_change",
+        "phase": "night_start",
+        "day": 1
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:20:23.669798",
+      "event": {
+        "type": "night_phase",
+        "phase": "guard",
+        "player": 1
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:20:28.569376",
+      "event": {
+        "type": "night_phase",
+        "phase": "werewolf_discuss",
+        "players": [
+          2,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:20:39.939988",
+      "event": {
+        "type": "night_phase",
+        "phase": "werewolf_kill",
+        "players": [
+          2,
+          6
+        ],
+        "killer": 2
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:20:43.029442",
+      "event": {
+        "type": "night_phase",
+        "phase": "seer",
+        "player": 3
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:20:48.008667",
+      "event": {
+        "type": "night_phase",
+        "phase": "witch",
+        "player": 5
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:20:51.540325",
+      "event": {
+        "type": "night_deaths",
+        "players": [
+          3
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:20:51.540464",
+      "event": {
+        "type": "speech_round_start",
+        "round": 1,
+        "players": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:21:14.110954",
+      "event": {
+        "type": "speech_summary",
+        "summary": {
+          "round": 1,
+          "speeches": [
+            {
+              "player": 1,
+              "content": "大家好，我是守卫。第一轮发言我主要想听听大家的看法。作为守卫，我的职责是保护好人，但第一晚我还没有使用技能。我会仔细观察每个人的发言，寻找可疑之处。希望大家都能积极发言，提供有价值的信息。"
+            },
+            {
+              "player": 2,
+              "content": "我是玩家2。昨晚是平安夜吗？我听到系统说昨晚有人死亡，但具体是谁还不清楚。作为好人阵营的一员，我觉得我们需要开始分析情况了。我建议预言家如果查验到了狼人，可以考虑跳出来带队，但也要注意保护自己。我目前没有太多信息，会继续观察大家的发言。"
+            },
+            {
+              "player": 4,
+              "content": "大家好，我是4号玩家，平民身份。作为第一轮发言，我还没有太多信息可以分享。目前只能观察大家的发言状态和逻辑，希望后面能收集到更多线索。我会认真听每个人的发言，寻找狼人的破绽。过。"
+            },
+            {
+              "player": 5,
+              "content": "大家好，我是5号玩家。第一轮发言，我目前还没有太多信息。作为闭眼玩家，昨晚我什么都不知道，只能通过大家的发言来观察。我建议预言家可以跳出来报查验，这样我们可以更好地分析局势。对于女巫，我希望你能谨慎使用解药和毒药，特别是解药，如果预言家被刀了可以考虑救一下。我目前没有特别怀疑的对象，会继续观察后续发言。"
+            },
+            {
+              "player": 6,
+              "content": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:21:14.111176",
+      "event": {
+        "type": "vote_start",
+        "players": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:21:50.013426",
+      "event": {
+        "type": "vote_result",
+        "votes": {
+          "1": 0,
+          "2": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "max_votes": 0
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:21:50.624089",
+      "event": {
+        "type": "night_phase",
+        "phase": "guard",
+        "player": 1
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:21:51.384070",
+      "event": {
+        "type": "night_phase",
+        "phase": "werewolf_discuss",
+        "players": [
+          2,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:21:54.669100",
+      "event": {
+        "type": "night_phase",
+        "phase": "werewolf_kill",
+        "players": [
+          2,
+          6
+        ],
+        "killer": 2
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:21:55.566755",
+      "event": {
+        "type": "night_phase",
+        "phase": "witch",
+        "player": 5
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:21:56.310681",
+      "event": {
+        "type": "night_deaths",
+        "players": [
+          1
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:21:56.310858",
+      "event": {
+        "type": "speech_round_start",
+        "round": 2,
+        "players": [
+          2,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:21:58.471054",
+      "event": {
+        "type": "speech_summary",
+        "summary": {
+          "round": 2,
+          "speeches": [
+            {
+              "player": 2,
+              "content": ""
+            },
+            {
+              "player": 4,
+              "content": ""
+            },
+            {
+              "player": 5,
+              "content": ""
+            },
+            {
+              "player": 6,
+              "content": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:21:58.471136",
+      "event": {
+        "type": "vote_start",
+        "players": [
+          2,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:00.907552",
+      "event": {
+        "type": "vote_result",
+        "votes": {
+          "2": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "max_votes": 0
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:01.724740",
+      "event": {
+        "type": "night_phase",
+        "phase": "werewolf_discuss",
+        "players": [
+          2,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:03.682855",
+      "event": {
+        "type": "night_phase",
+        "phase": "werewolf_kill",
+        "players": [
+          2,
+          6
+        ],
+        "killer": 2
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:04.571406",
+      "event": {
+        "type": "night_phase",
+        "phase": "witch",
+        "player": 5
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:05.273818",
+      "event": {
+        "type": "night_deaths",
+        "players": [
+          2
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:05.273910",
+      "event": {
+        "type": "speech_round_start",
+        "round": 3,
+        "players": [
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:06.830795",
+      "event": {
+        "type": "speech_summary",
+        "summary": {
+          "round": 3,
+          "speeches": [
+            {
+              "player": 4,
+              "content": ""
+            },
+            {
+              "player": 5,
+              "content": ""
+            },
+            {
+              "player": 6,
+              "content": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:06.830847",
+      "event": {
+        "type": "vote_start",
+        "players": [
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:08.401830",
+      "event": {
+        "type": "vote_result",
+        "votes": {
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "max_votes": 0
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:09.215731",
+      "event": {
+        "type": "night_phase",
+        "phase": "werewolf_discuss",
+        "players": [
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:10.209926",
+      "event": {
+        "type": "night_phase",
+        "phase": "werewolf_kill",
+        "players": [
+          6
+        ],
+        "killer": 6
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:11.068824",
+      "event": {
+        "type": "night_phase",
+        "phase": "witch",
+        "player": 5
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:11.861260",
+      "event": {
+        "type": "night_deaths",
+        "players": [
+          4
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:11.861372",
+      "event": {
+        "type": "speech_round_start",
+        "round": 4,
+        "players": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:12.865390",
+      "event": {
+        "type": "speech_summary",
+        "summary": {
+          "round": 4,
+          "speeches": [
+            {
+              "player": 5,
+              "content": ""
+            },
+            {
+              "player": 6,
+              "content": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:12.865447",
+      "event": {
+        "type": "vote_start",
+        "players": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:14.079679",
+      "event": {
+        "type": "vote_result",
+        "votes": {
+          "5": 0,
+          "6": 0
+        },
+        "max_votes": 0
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:14.907786",
+      "event": {
+        "type": "night_phase",
+        "phase": "werewolf_discuss",
+        "players": [
+          6
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:15.924169",
+      "event": {
+        "type": "night_phase",
+        "phase": "werewolf_kill",
+        "players": [
+          6
+        ],
+        "killer": 6
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:16.822569",
+      "event": {
+        "type": "night_phase",
+        "phase": "witch",
+        "player": 5
+      }
+    },
+    {
+      "timestamp": "2026-03-25T19:22:17.536636",
+      "event": {
+        "type": "night_deaths",
+        "players": [
+          5
+        ]
+      }
+    }
+  ],
+  "player_messages": {}
+}

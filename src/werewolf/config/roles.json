@@ -1,0 +1,99 @@
+{
+  "roles": [
+    {
+      "type": "villager",
+      "camp": "villager",
+      "description": "平民，没有任何特殊技能。",
+      "skills": []
+    },
+    {
+      "type": "werewolf",
+      "camp": "werewolf",
+      "description": "狼人，每晚可以杀害一名玩家。",
+      "skills": [
+        {
+          "name": "杀人",
+          "type": "kill",
+          "phase": "night_werewolf",
+          "max_uses": -1,
+          "description": "每晚选择一名玩家杀害"
+        }
+      ]
+    },
+    {
+      "type": "seer",
+      "camp": "villager",
+      "description": "预言家，每晚可以查验一名玩家的身份。",
+      "skills": [
+        {
+          "name": "查验",
+          "type": "check",
+          "phase": "night_seer",
+          "max_uses": -1,
+          "description": "每晚可以查验一名玩家的身份"
+        }
+      ]
+    },
+    {
+      "type": "witch",
+      "camp": "villager",
+      "description": "女巫，拥有解药和毒药各一瓶。",
+      "skills": [
+        {
+          "name": "解药",
+          "type": "use_antidote",
+          "phase": "night_witch",
+          "max_uses": 1,
+          "description": "使用解药救当晚被杀的人"
+        },
+        {
+          "name": "毒药",
+          "type": "use_poison",
+          "phase": "night_witch",
+          "max_uses": 1,
+          "description": "使用毒药毒杀一名玩家"
+        }
+      ]
+    },
+    {
+      "type": "guard",
+      "camp": "villager",
+      "description": "守卫，每晚可以守护一名玩家。",
+      "skills": [
+        {
+          "name": "守护",
+          "type": "guard",
+          "phase": "night_guard",
+          "max_uses": -1,
+          "description": "每晚守护一名玩家，不能连续守护同一人"
+        }
+      ]
+    },
+    {
+      "type": "hunter",
+      "camp": "villager",
+      "description": "猎人，死亡时可以开枪带走一名玩家。",
+      "skills": [
+        {
+          "name": "开枪",
+          "type": "shoot",
+          "phase": "day_vote",
+          "max_uses": 1,
+          "description": "死亡时开枪带走一名玩家"
+        }
+      ]
+    }
+  ],
+  "default_config": {
+    "player_count": 6,
+    "role_distribution": {
+      "werewolf": 2,
+      "villager": 2,
+      "seer": 1,
+      "witch": 1,
+      "guard": 1
+    },
+    "speech_rounds": 4,
+    "mode": "llm"
+  }
+}

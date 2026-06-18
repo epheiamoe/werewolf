@@ -1,0 +1,148 @@
+{
+  "game_id": "sample_20260325_120000",
+  "created_at": "2026-03-25T12:00:00",
+  "config": {
+    "player_names": ["玩家1", "玩家2", "玩家3", "玩家4", "玩家5", "玩家6"],
+    "role_distribution": {
+      "werewolf": 2,
+      "villager": 2,
+      "seer": 1,
+      "witch": 1,
+      "guard": 1
+    },
+    "speech_rounds": 4,
+    "mode": "llm"
+  },
+  "events": [
+    {
+      "timestamp": "2026-03-25T12:00:01",
+      "event": {
+        "type": "game_start",
+        "players": [
+          {"id": 1, "name": "玩家1", "role": "werewolf"},
+          {"id": 2, "name": "玩家2", "role": "villager"},
+          {"id": 3, "name": "玩家3", "role": "werewolf"},
+          {"id": 4, "name": "玩家4", "role": "seer"},
+          {"id": 5, "name": "玩家5", "role": "witch"},
+          {"id": 6, "name": "玩家6", "role": "guard"}
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-03-25T12:00:02",
+      "event": {"type": "phase_change", "phase": "night_start", "day": 1}
+    },
+    {
+      "timestamp": "2026-03-25T12:00:03",
+      "event": {"type": "night_phase", "phase": "werewolf", "players": [1, 3]}
+    },
+    {
+      "timestamp": "2026-03-25T12:00:10",
+      "event": {"type": "night_phase", "phase": "seer", "player": 4}
+    },
+    {
+      "timestamp": "2026-03-25T12:00:15",
+      "event": {"type": "night_phase", "phase": "guard", "player": 6}
+    },
+    {
+      "timestamp": "2026-03-25T12:00:20",
+      "event": {"type": "night_phase", "phase": "witch", "player": 5}
+    },
+    {
+      "timestamp": "2026-03-25T12:00:25",
+      "event": {"type": "night_deaths", "players": [2]}
+    },
+    {
+      "timestamp": "2026-03-25T12:00:30",
+      "event": {"type": "day_start", "day": 2}
+    },
+    {
+      "timestamp": "2026-03-25T12:00:35",
+      "event": {"type": "speech_round_start", "round": 1, "players": [1, 3, 4, 5, 6]}
+    },
+    {
+      "timestamp": "2026-03-25T12:01:00",
+      "event": {
+        "type": "speech_summary",
+        "summary": {
+          "round": 1,
+          "speeches": [
+            {"player": 1, "content": "我是好人，过。"},
+            {"player": 3, "content": "玩家2死了，我归票给玩家5。"},
+            {"player": 4, "content": "我查验了玩家1，他是狼人。"},
+            {"player": 5, "content": "我是女巫，昨晚救了玩家2。"},
+            {"player": 6, "content": "我守护了玩家4。"}
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2026-03-25T12:01:30",
+      "event": {"type": "vote_start", "players": [1, 3, 4, 5, 6]}
+    },
+    {
+      "timestamp": "2026-03-25T12:02:00",
+      "event": {"type": "vote_result", "votes": {"1": 0, "3": 2, "4": 1, "5": 1, "6": 1}, "max_votes": 2}
+    },
+    {
+      "timestamp": "2026-03-25T12:02:05",
+      "event": {"type": "player_eliminated", "player": 3}
+    },
+    {
+      "timestamp": "2026-03-25T12:02:10",
+      "event": {"type": "phase_change", "phase": "night_start", "day": 3}
+    },
+    {
+      "timestamp": "2026-03-25T12:02:30",
+      "event": {"type": "night_deaths", "players": []}
+    },
+    {
+      "timestamp": "2026-03-25T12:02:35",
+      "event": {"type": "day_start", "day": 4}
+    },
+    {
+      "timestamp": "2026-03-25T12:03:00",
+      "event": {"type": "speech_summary", "summary": {"round": 2, "speeches": []}}
+    },
+    {
+      "timestamp": "2026-03-25T12:03:30",
+      "event": {"type": "vote_result", "votes": {"1": 3, "4": 1, "5": 1, "6": 0}, "max_votes": 3}
+    },
+    {
+      "timestamp": "2026-03-25T12:03:35",
+      "event": {"type": "player_eliminated", "player": 1}
+    },
+    {
+      "timestamp": "2026-03-25T12:03:40",
+      "event": {"type": "game_over", "winner": "villager"}
+    }
+  ],
+  "player_messages": {
+    "1": [
+      {"role": "user", "content": "游戏开始！你是玩家 1 (玩家1)，你的角色是 werewolf。狼人，每晚可以杀害一名玩家。", "tool_calls": null, "tool_call_id": null, "name": null},
+      {"role": "assistant", "content": "", "tool_calls": [{"id": "call_1", "function": {"name": "kill", "arguments": "{\"target\": 2}"}}], "tool_call_id": "call_1", "name": "kill"},
+      {"role": "tool", "content": "{'success': True, 'target': 2, 'message': '狼人选择杀害了玩家 2'}", "tool_calls": null, "tool_call_id": "call_1", "name": "kill"}
+    ],
+    "2": [
+      {"role": "user", "content": "游戏开始！你是玩家 2 (玩家2)，你的角色是 villager。平民，没有任何特殊技能。", "tool_calls": null, "tool_call_id": null, "name": null}
+    ],
+    "3": [
+      {"role": "user", "content": "游戏开始！你是玩家 3 (玩家3)，你的角色是 werewolf。狼人，每晚可以杀害一名玩家。", "tool_calls": null, "tool_call_id": null, "name": null}
+    ],
+    "4": [
+      {"role": "user", "content": "游戏开始！你是玩家 4 (玩家4)，你的角色是 seer。预言家，每晚可以查验一名玩家的身份。", "tool_calls": null, "tool_call_id": null, "name": null}
+    ],
+    "5": [
+      {"role": "user", "content": "游戏开始！你是玩家 5 (玩家5)，你的角色是 witch。女巫，拥有解药和毒药各一瓶。", "tool_calls": null, "tool_call_id": null, "name": null}
+    ],
+    "6": [
+      {"role": "user", "content": "游戏开始！你是玩家 6 (玩家6)，你的角色是 guard。守卫，每晚可以守护一名玩家。", "tool_calls": null, "tool_call_id": null, "name": null}
+    ]
+  },
+  "final_state": {
+    "phase": "game_over",
+    "winner": "villager",
+    "day": 4,
+    "round": 2
+  }
+}
